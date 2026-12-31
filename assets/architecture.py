@@ -239,7 +239,7 @@ AGENT_TOOLS = ("HOI4 Agent Tools", "Indexes, validates, edits and renders maps, 
 MOD = ("Mod folder in Git", ["script", "map", "interface", "art", "3D models"])
 KIT = ("Agentic HOI4 Modding", "The kit. Instructs the agent.", "42 skills, 24 specialist agents, file checks, offline wiki")
 CONTENT = [("HOI4 Imagegen (MCP)", "Icons, portraits, flags, event art, interface art"),
-           ("HOI4 Portraits for ComfyUI", "Photo or text to painted leader portrait"),
+           ("HOI4 Portrait Workflow", "Photo or text to painted leader portrait"),
            ("HOI4 Blender Tools", "3D models and animations: edit, check, export")]
 GAME = ("Hearts of Iron IV", "The running game loads the mod. This is the real test.")
 EXTENDER = ("HOI4 Script Extender", "Abilities the game's own script does not have")
