@@ -68,17 +68,18 @@
 <text x="390" y="557.26" font-size="16" fill="#47507a">42 skills, 24 specialist</text>
 <text x="390" y="580.26" font-size="16" fill="#47507a">agents, file checks, offline</text>
 <text x="390" y="603.26" font-size="16" fill="#47507a">wiki</text>
-<rect x="24" y="548" width="288" height="312" rx="14" fill="url(#card)" stroke="#d3d8ee" stroke-width="1.25"/>
+<rect x="24" y="548" width="288" height="334" rx="14" fill="url(#card)" stroke="#d3d8ee" stroke-width="1.25"/>
 <text x="42" y="580.26" font-size="16" fill="#47507a" class="b">Content tools</text>
 <text x="42" y="618.12" font-size="17" fill="#11163a" class="b">HOI4 Imagegen (MCP)</text>
 <text x="42" y="642.26" font-size="16" fill="#47507a">Icons, portraits, flags, event art,</text>
 <text x="42" y="665.26" font-size="16" fill="#47507a">interface art</text>
-<text x="42" y="703.12" font-size="17" fill="#11163a" class="b">HOI4 Portrait Workflow</text>
-<text x="42" y="727.26" font-size="16" fill="#47507a">Photo or text to painted leader</text>
-<text x="42" y="750.26" font-size="16" fill="#47507a">portrait</text>
-<text x="42" y="788.12" font-size="17" fill="#11163a" class="b">HOI4 Blender Tools</text>
-<text x="42" y="812.26" font-size="16" fill="#47507a">3D models and animations: edit,</text>
-<text x="42" y="835.26" font-size="16" fill="#47507a">check, export</text>
+<text x="42" y="703.12" font-size="17" fill="#11163a" class="b">HOI4 ComfyUI Portrait</text>
+<text x="42" y="727.12" font-size="17" fill="#11163a" class="b">Workflow</text>
+<text x="42" y="751.26" font-size="16" fill="#47507a">Photo or text to painted leader</text>
+<text x="42" y="774.26" font-size="16" fill="#47507a">portrait</text>
+<text x="42" y="812.12" font-size="17" fill="#11163a" class="b">HOI4 Blender Tools</text>
+<text x="42" y="836.26" font-size="16" fill="#47507a">3D models and animations: edit,</text>
+<text x="42" y="859.26" font-size="16" fill="#47507a">check, export</text>
 <rect x="688" y="328" width="288" height="196" rx="14" fill="url(#card)" stroke="#8fcdb5" stroke-width="1.25"/>
 <text x="706" y="360.26" font-size="16" fill="#08704c" class="b">MCP server</text>
 <text x="706" y="390.56" font-size="21" fill="#11163a" class="b">HOI4 Live Tools</text>

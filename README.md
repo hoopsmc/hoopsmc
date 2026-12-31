@@ -33,7 +33,7 @@ An MCP server for everything in the mod's source, without starting the game. An 
 
 An MCP server for the art of a mod: icons, leader portraits, flags, event and loading pictures, unit counters, buildings, window skins and animated sprites. It plans each picture in the style of the mod, generates it, brings it into the game's format and installs it after a review.
 
-### [HOI4 Portrait Workflow](https://github.com/hoopsmc/comfyui-hoi4-portraits)
+### [HOI4 ComfyUI Portrait Workflow](https://github.com/hoopsmc/comfyui-hoi4-portraits)
 
 <a href="https://github.com/hoopsmc/comfyui-hoi4-portraits"><img src="media/portraits.webp" width="100%" alt="A faded photograph, the restored colour photograph and the painted game portrait of the same man"></a>
 
@@ -100,4 +100,4 @@ Read on 31 December 2026.
 
 ## Licences
 
-The kit, Setup and Agent Tools are Apache-2.0. Imagegen, Portrait Workflow and Script Extender are MIT, Blender Tools GPL-3.0 and Factory AGPL-3.0. Live Tools is free for noncommercial use under PolyForm Noncommercial.
+The kit, Setup and Agent Tools are Apache-2.0. Imagegen, ComfyUI Portrait Workflow and Script Extender are MIT, Blender Tools GPL-3.0 and Factory AGPL-3.0. Live Tools is free for noncommercial use under PolyForm Noncommercial.
