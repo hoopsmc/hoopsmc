@@ -29,7 +29,7 @@ An MCP server for everything in the mod's source, without starting the game. An 
 
 ### [HOI4 Imagegen](https://github.com/hoopsmc/hoi4-imagegen-mcp)
 
-<a href="https://github.com/hoopsmc/hoi4-imagegen-mcp"><img src="media/imagegen.webp" width="100%" alt="Generated game art: focus icons, equipment, news and report pictures, super events and flags"></a>
+<a href="https://github.com/hoopsmc/hoi4-imagegen-mcp"><img src="media/imagegen.webp" width="100%" alt="Generated game art: focus icons, equipment, news pictures, super events, flags, faction logos, unit counters, doctrines, division emblems and medals"></a>
 
 An MCP server for the art of a mod: icons, leader portraits, flags, event and loading pictures, unit counters, buildings, window skins and animated sprites. It plans each picture in the style of the mod, generates it, brings it into the game's format and installs it after a review.
 
