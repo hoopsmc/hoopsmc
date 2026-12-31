@@ -23,9 +23,7 @@ Read on 31 December 2026.
 
 - [`hoi4-agent-tools` on npm](https://www.npmjs.com/package/hoi4-agent-tools): 8,022 downloads from 1 to 30 December. npm counts automated installs too.
 - [Setup releases](https://github.com/hoopsmc/HOI4-Mod-Setup/releases): 2,351 installer downloads since 13 October, without update checks.
-- [Shelter](https://github.com/IT-Shelter-Labs/shelter), a voice assistant for Windows, Linux and Android, connects to HOI4 through Live Tools.
-- [HOI_BattleOfAgents](https://github.com/Jianqu0817/HOI_BattleOfAgents) lets language models play countries against each other. It reads the game's files with modules from Live Tools 1.3.0.
-- [patis-hoi4-agora-addon](https://github.com/negabols1-cyber/patis-hoi4-agora-addon), a mod with a 161-focus tree for Syria, has the kit, Agent Tools and Imagegen installed.
+- Projects by other developers build on the tools, among them a voice assistant and a mod with a 170-focus tree.
 
 ## The projects
 
