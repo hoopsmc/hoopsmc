@@ -2,7 +2,80 @@
 
 I make mods for the strategy game Hearts of Iron IV (HOI4) and develop HOI4 Factory, the tools with which AI agents build them.
 
-[hoi4factory.app](https://hoi4factory.app) · [Tool wiki](https://hoi4factory.app/wiki/tools) · [Discord](https://discord.gg/rAXesGcT2t) · [YouTube](https://www.youtube.com/@ChaosRedux)
+<a href="https://hoi4factory.app"><img src="https://hoi4factory.app/img/workshop/cards/website.gif" width="100%" alt="Website: hoi4factory.app"></a>
+<a href="https://hoi4factory.app/wiki/tools"><img src="media/wiki.gif" width="100%" alt="Tool wiki: every tool, what it does and how it works"></a>
+<a href="https://discord.gg/rAXesGcT2t"><img src="https://hoi4factory.app/img/workshop/cards/discord.gif" width="100%" alt="Discord: ask a question, show your mod"></a>
+<a href="https://www.youtube.com/@ChaosRedux"><img src="https://hoi4factory.app/img/workshop/cards/youtube.gif" width="100%" alt="YouTube: @ChaosRedux"></a>
+
+## The tools
+
+### [Agentic HOI4 Modding](https://github.com/hoopsmc/Agentic-HOI4-Modding)
+
+<a href="https://github.com/hoopsmc/Agentic-HOI4-Modding"><img src="media/kit.webp" width="100%" alt="A focus tree, a creature beside a city and two windows of the mod ZIN in the game"></a>
+
+The kit with which a coding agent plans and builds a whole mod: map, countries, characters, focus trees, events, decisions, windows, technologies, units, art, 3D models, sound and text. It puts 42 skills, 24 specialist agents, an offline script wiki and file checks into the mod folder.
+
+### [HOI4 Agentic Setup](https://github.com/hoopsmc/HOI4-Mod-Setup)
+
+<a href="https://github.com/hoopsmc/HOI4-Mod-Setup"><img src="media/setup.webp" width="100%" alt="Setup creates a mod, takes the choice of workflows and coding clients, downloads the parts and reports that the mod is ready"></a>
+
+The app that prepares a new or existing mod for AI work, on Windows, macOS, Linux or in the browser. It installs the kit and the tools you choose, writes the instructions for Claude Code, Codex, Cursor and other coding clients, and later updates and repairs them. It asks before it changes a file you edited.
+
+### [HOI4 Agent Tools](https://github.com/hoopsmc/hoi4-agent-tools)
+
+<a href="https://github.com/hoopsmc/hoi4-agent-tools"><img src="media/agent-tools.webp" width="100%" alt="An island is sketched and written into the map files while a focus tree grows branch by branch"></a>
+
+An MCP server for everything in the mod's source, without starting the game. An agent looks up script documentation, finds and explains errors, writes and draws world maps, focus trees, technologies, windows, events and decisions, calculates what the AI is likely to choose and tests game mechanics.
+
+### [HOI4 Imagegen](https://github.com/hoopsmc/hoi4-imagegen-mcp)
+
+<a href="https://github.com/hoopsmc/hoi4-imagegen-mcp"><img src="media/imagegen.webp" width="100%" alt="Pages of generated game art: focus icons, units, events, equipment, spies, buildings and interface parts"></a>
+
+An MCP server for the art of a mod: icons, leader portraits, flags, event and loading pictures, unit counters, buildings, window skins and animated sprites. It plans each picture in the style of the mod, generates it, brings it into the game's format and installs it after a review.
+
+### [HOI4 Portraits for ComfyUI](https://github.com/hoopsmc/comfyui-hoi4-portraits)
+
+<a href="https://github.com/hoopsmc/comfyui-hoi4-portraits"><img src="media/portraits.webp" width="100%" alt="A faded photograph, the restored colour photograph and the painted game portrait of the same man"></a>
+
+ComfyUI workflows that turn photos or a written description into leader portraits in the painted style of the game. They restore and colour old photos, keep the person recognisable, work on one picture or a whole folder and export the files the game loads.
+
+### [HOI4 Blender Tools](https://github.com/hoopsmc/hoi4-blender-tools)
+
+<a href="https://github.com/hoopsmc/hoi4-blender-tools"><img src="media/blender-tools.webp" width="100%" alt="A tank as reference picture, bare model, textured model and driving unit"></a>
+
+A Blender add-on for the game's 3D models and animations. It opens them, lets you change shape, parts, materials and movement, finds faults before the export, shows the unit at map size and works from scripts too.
+
+### [HOI4 Live Tools](https://github.com/hoopsmc/HOI4-Live-Tools)
+
+<a href="https://github.com/hoopsmc/HOI4-Live-Tools"><img src="media/live-tools.webp" width="100%" alt="An agent gets the order to take Poland, draws battle plans and moves the armies in the running game"></a>
+
+An MCP server that lets an agent use the running game. It tests the events, focuses, decisions and windows of a mod and reports faults with screenshot and log line. It reads the state of the campaign, gives orders like a player and plays campaigns from a plan.
+
+### [HOI4 Script Extender](https://github.com/hoopsmc/hoi4-script-extender)
+
+<a href="https://github.com/hoopsmc/hoi4-script-extender"><img src="media/script-extender.webp" width="100%" alt="A volcano erupts, an island rises from the sea, a meteor strikes and a front burns on the game map"></a>
+
+Gives mods about fifty abilities that the game's own script does not have. Mods can react to battles, captured land, focuses, technologies, buildings, ships, trade and decisions, change terrain, borders and coastlines, set light, colour, snow and weather, stage camera scenes with moving models, adapt the game's windows and control time, combat and production.
+
+### More of HOI4 Factory
+
+- **[ChaosX Bot](https://github.com/hoopsmc/chaosx-discord-bot)** answers modding questions on Discord, reads screenshots and error messages, looks up script commands and draws focus trees and event chains.
+- **[HOI4 Factory](https://github.com/hoopsmc/hoi4-factory)**, in development, is the workspace for whole mods in the browser, with visual editors, an agent that works on its own branch and the mod's files in Git.
+- **[HOI4 Engine Accelerator](https://github.com/hoopsmc/hoi4-engine-accelerator)**, an experiment without a release, is meant to make the game's simulation faster while a campaign ends the same.
+
+## The mods
+
+### [ZIN](https://hoi4factory.app/wiki/zin)
+
+<a href="https://hoi4factory.app/wiki/zin"><img src="media/zin.webp" width="100%" alt="A storm over a walled city, a dragon in flight and snowy mountains on the map of ZIN"></a>
+
+A total conversion in development that turns the World War II game into the fantasy continent of Aoaz: its own map, realms, peoples and history, with heroes, magic, towers, spies, court and economy, great enemies and disasters. [How ZIN is built](https://hoi4factory.app/blog/how-zin-is-built/) follows it from source files into the game.
+
+### [Chaos Redux](https://github.com/hoopsmc/Chaos-Redux)
+
+<a href="https://github.com/hoopsmc/Chaos-Redux"><img src="media/chaos-redux.webp" width="100%" alt="An event window, a combat robot, a night lit by the pointer and an event about a train without brakes"></a>
+
+A mod in which random events and linked crises break up the campaign. A Chaos Meter rises with wars, deaths and unrest and decides how far events evolve, up to scenarios that end the world. Famine, migration, poisoned air, chemical and biological weapons and special projects belong to it. Each event can be turned off in the settings.
 
 ## How an agent knows that a mod works
 
@@ -25,31 +98,6 @@ Read on 31 December 2026.
 - [Setup releases](https://github.com/hoopsmc/HOI4-Mod-Setup/releases): 2,351 installer downloads since 13 October, without update checks.
 - Projects by other developers build on the tools, among them a voice assistant and a mod with a 170-focus tree.
 
-## The projects
-
-**Set up and instruct the agent**
-- **[Agentic HOI4 Modding](https://github.com/hoopsmc/Agentic-HOI4-Modding)** is the kit in the mod folder: 42 skills, 24 specialist agents, file checks and an offline wiki. A JSON ledger lists each feature's dependencies and the files its writer may change, so several agents can work at once.
-- **[HOI4 Agentic Setup](https://github.com/hoopsmc/HOI4-Mod-Setup)** is the desktop app that installs the kit and registers the MCP servers. A lock file records every file it manages, and files you changed are put up for review before an update.
-
-**Build**
-- **[HOI4 Agent Tools](https://github.com/hoopsmc/hoi4-agent-tools)** is the MCP server of the offline loop. Its mechanic tests count passed, failed and unresolved separately, so an undecided case is never reported as a pass.
-- **[HOI4 Imagegen](https://github.com/hoopsmc/hoi4-imagegen-mcp)** is an MCP server for icons, flags and event pictures. Each of its 52 still asset families has the canvas size measured from the installed game.
-- **[HOI4 Portraits for ComfyUI](https://github.com/hoopsmc/comfyui-hoi4-portraits)** turns a photo into a leader portrait. One graph restores the photo, applies a style LoRA and saves a 156 × 210 DDS.
-- **[HOI4 Blender Tools](https://github.com/hoopsmc/hoi4-blender-tools)** opens, checks and exports the game's models. The sample aircraft, exported without edits, gives a byte-identical file.
-
-**Run and test**
-- **[HOI4 Live Tools](https://github.com/hoopsmc/HOI4-Live-Tools)** is the MCP server of the live loop. On macOS, 106 read tools take the state from process memory without pausing the game, and 124 action tools check their effect and return a receipt.
-- **[HOI4 Script Extender](https://github.com/hoopsmc/hoi4-script-extender)** adds script commands, battle events and map effects on Windows. It compares the SHA-256 of the game with known builds before it installs a hook, and leaves an unknown build unchanged.
-
-**In development**
-- **[HOI4 Factory](https://github.com/hoopsmc/hoi4-factory)** is a hosted workspace with a Rust agent that keeps mods in Git.
-- **[HOI4 Engine Accelerator](https://github.com/hoopsmc/hoi4-engine-accelerator)** is a design and test plan for faster test campaigns.
-
-[ChaosX Bot](https://github.com/hoopsmc/chaosx-discord-bot) answers questions about the tools on Discord.
+## Licences
 
 The kit, Setup and Agent Tools are Apache-2.0. Imagegen, Portraits and Script Extender are MIT, Blender Tools GPL-3.0 and Factory AGPL-3.0. Live Tools is free for noncommercial use under PolyForm Noncommercial.
-
-## The mods
-
-- **[ZIN](https://hoi4factory.app/wiki/zin)**, in development, replaces the game's map, countries and units with a fantasy world. [How ZIN is built](https://hoi4factory.app/blog/how-zin-is-built/) follows it from source files into the game.
-- **[Chaos Redux](https://github.com/hoopsmc/Chaos-Redux)** adds a Chaos Meter that rises with wars and deaths and decides how far world events escalate.

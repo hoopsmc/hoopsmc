@@ -229,7 +229,7 @@ DESC = ("A person describes a mod to a coding agent (Codex, Claude Code, Cursor 
         "in seconds, without starting the game. Content tools add icons, flags, event art, leader portraits "
         "and 3D units to the folder. Live loop: the game Hearts of Iron IV loads the mod, HOI4 Live Tools "
         "starts and plays it and returns a report with evidence to the agent. HOI4 Script Extender adds "
-        "script commands and battle events inside the game. The desktop app HOI4 Agentic Setup installs "
+        "abilities inside the game that its own script does not have. The desktop app HOI4 Agentic Setup installs "
         "the kit and registers the MCP servers with the agent.")
 
 PERSON = ("Modder", "describes a mod, plays the result")
@@ -238,11 +238,11 @@ MCP = "MCP server"
 AGENT_TOOLS = ("HOI4 Agent Tools", "Indexes, validates, edits and renders maps, focus trees, windows and events from source.")
 MOD = ("Mod folder in Git", ["script", "map", "interface", "art", "3D models"])
 KIT = ("Agentic HOI4 Modding", "The kit. Instructs the agent.", "42 skills, 24 specialist agents, file checks, offline wiki")
-CONTENT = [("HOI4 Imagegen (MCP)", "Icons, flags, event art as DDS and TGA"),
-           ("HOI4 Portraits for ComfyUI", "Photo to 156 x 210 leader portrait"),
-           ("HOI4 Blender Tools", ".mesh and .anim units, with Tripo or Meshy models")]
+CONTENT = [("HOI4 Imagegen (MCP)", "Icons, portraits, flags, event art, interface art"),
+           ("HOI4 Portraits for ComfyUI", "Photo or text to painted leader portrait"),
+           ("HOI4 Blender Tools", "3D models and animations: edit, check, export")]
 GAME = ("Hearts of Iron IV", "The running game loads the mod. This is the real test.")
-EXTENDER = ("HOI4 Script Extender", "Windows, Rust: new script commands and battle events")
+EXTENDER = ("HOI4 Script Extender", "Abilities the game's own script does not have")
 LIVE = ("HOI4 Live Tools", "Starts the game, reads its state, acts with player input, "
         "collects error.log and screenshots, returns a report with evidence.")
 SETUP = ("HOI4 Agentic Setup", "Desktop app (Rust, Tauri). Installs the kit into the mod folder and "
