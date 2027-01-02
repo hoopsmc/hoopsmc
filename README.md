@@ -90,14 +90,6 @@ A mod is a folder of script, map bitmaps, window layouts, textures and 3D models
   <img width="100%" src="assets/architecture-light.svg" alt="A modder describes a mod to a coding agent. In the offline loop the agent checks and renders the mod folder through HOI4 Agent Tools. In the live loop Hearts of Iron IV loads the mod, and HOI4 Live Tools plays it and returns a report to the agent. Content tools add art and models, and HOI4 Agentic Setup installs the kit and registers the MCP servers.">
 </picture>
 
-## Who uses it
-
-Read on 31 December 2026.
-
-- [`hoi4-agent-tools` on npm](https://www.npmjs.com/package/hoi4-agent-tools): 8,022 downloads from 1 to 30 December. npm counts automated installs too.
-- [Setup releases](https://github.com/hoopsmc/HOI4-Mod-Setup/releases): 2,351 installer downloads since 13 October, without update checks.
-- Projects by other developers build on the tools, among them a voice assistant and a mod with a 170-focus tree.
-
 ## Licences
 
 The kit, Setup and Agent Tools are Apache-2.0. Imagegen, ComfyUI Portrait Workflow and Script Extender are MIT, Blender Tools GPL-3.0 and Factory AGPL-3.0. Live Tools is free for noncommercial use under PolyForm Noncommercial.
