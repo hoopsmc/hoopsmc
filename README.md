@@ -6,6 +6,7 @@ I make mods for the strategy game Hearts of Iron IV (HOI4) and develop HOI4 Fact
 <a href="https://hoi4factory.app/wiki/tools"><img src="media/wiki.gif" width="100%" alt="Tool wiki: every tool, what it does and how it works"></a>
 <a href="https://discord.gg/rAXesGcT2t"><img src="https://hoi4factory.app/img/workshop/cards/discord.gif" width="100%" alt="Discord: ask a question, show your mod"></a>
 <a href="https://www.youtube.com/@ChaosRedux"><img src="https://hoi4factory.app/img/workshop/cards/youtube.gif" width="100%" alt="YouTube: @ChaosRedux"></a>
+<a href="https://ko-fi.com/hoopsmccann"><img src="https://hoi4factory.app/img/workshop/cards/kofi.gif" width="100%" alt="Support on Ko-fi"></a>
 
 ## The tools
 
